@@ -1,0 +1,1309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ajay Pandey Wellness — Acupressure, Acupuncture &amp; Ayurvedic Lifestyle Supplement</title>
+  <meta name="description" content="Live Zoom acupressure and acupuncture batches with Ajay Pandey (ASPEUS Prayagraj) alongside the Daily Lifestyle Kadha supplement crafted from Vijaysar, Moringa leaves, Ashwagandha, and Musli." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg-cream: #FBF8F3;
+      --bg-warm: #F4EFE6;
+      --bg-card: #FFFFFF;
+      --sage-deep: #223A2E;
+      --sage-mid: #3A5A49;
+      --sage-soft: #E8EFEA;
+      --terracotta: #B55D3A;
+      --terracotta-dark: #934729;
+      --gold: #B89246;
+      --ink: #1E2421;
+      --ink-muted: #525E58;
+      --border: #E2DACB;
+      --shadow-sm: 0 4px 18px rgba(34, 58, 46, 0.06);
+      --shadow-md: 0 14px 36px rgba(34, 58, 46, 0.10);
+      --radius-sm: 10px;
+      --radius-md: 18px;
+      --radius-lg: 26px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      background-color: var(--bg-cream);
+      color: var(--ink);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .sanskrit {
+      font-family: 'Noto Sans Devanagari', sans-serif;
+    }
+
+    h1, h2, h3, .font-display {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      color: var(--sage-deep);
+      line-height: 1.18;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1160px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 12px 22px;
+      border-radius: 999px;
+      font-weight: 600;
+      font-size: 0.94rem;
+      text-decoration: none;
+      cursor: pointer;
+      border: 1.5px solid transparent;
+      transition: transform 0.18s ease, background-color 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease;
+    }
+
+    .btn:hover {
+      transform: translateY(-1px);
+    }
+
+    .btn-primary {
+      background-color: var(--sage-deep);
+      color: #FFFFFF;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .btn-primary:hover {
+      background-color: var(--sage-mid);
+    }
+
+    .btn-terracotta {
+      background-color: var(--terracotta);
+      color: #FFFFFF;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .btn-terracotta:hover {
+      background-color: var(--terracotta-dark);
+    }
+
+    .btn-outline {
+      background-color: transparent;
+      color: var(--sage-deep);
+      border-color: var(--sage-deep);
+    }
+
+    .btn-outline:hover {
+      background-color: var(--sage-soft);
+    }
+
+    .btn-sm {
+      padding: 9px 16px;
+      font-size: 0.86rem;
+    }
+
+    /* Header */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background-color: rgba(251, 248, 243, 0.95);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      min-height: 78px;
+      padding: 10px 0;
+    }
+
+    .brand-lockup {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      color: var(--sage-deep);
+    }
+
+    .brand-text strong {
+      display: block;
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.35rem;
+      font-weight: 700;
+      line-height: 1.1;
+      color: var(--sage-deep);
+    }
+
+    .brand-text span {
+      display: block;
+      font-size: 0.78rem;
+      color: var(--terracotta);
+      font-weight: 600;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 22px;
+      list-style: none;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      color: var(--ink);
+      font-weight: 500;
+      font-size: 0.92rem;
+    }
+
+    .nav-links a:hover {
+      color: var(--terracotta);
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .menu-toggle {
+      display: none;
+      background: var(--bg-warm);
+      border: 1px solid var(--border);
+      color: var(--sage-deep);
+      border-radius: 10px;
+      padding: 8px 12px;
+      font-size: 1rem;
+      cursor: pointer;
+    }
+
+    /* Hero */
+    .hero {
+      padding: 54px 0 64px;
+      background: radial-gradient(circle at top right, rgba(181, 93, 58, 0.08), transparent 48%),
+                  radial-gradient(circle at bottom left, rgba(58, 90, 73, 0.08), transparent 52%);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 40px;
+      align-items: center;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background-color: var(--sage-soft);
+      color: var(--sage-deep);
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      margin-bottom: 16px;
+    }
+
+    .hero h1 {
+      font-size: clamp(2.3rem, 4.4vw, 3.55rem);
+      margin-bottom: 14px;
+    }
+
+    .hero-tagline {
+      font-size: 1.08rem;
+      color: var(--terracotta-dark);
+      font-weight: 600;
+      margin-bottom: 14px;
+    }
+
+    .hero p.lead {
+      color: var(--ink-muted);
+      font-size: 1rem;
+      margin-bottom: 24px;
+      max-width: 600px;
+    }
+
+    .hero-cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 24px;
+    }
+
+    .hero-highlights {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      font-size: 0.88rem;
+      color: var(--sage-deep);
+      font-weight: 500;
+    }
+
+    .portrait-card {
+      background-color: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 20px;
+      box-shadow: var(--shadow-md);
+      text-align: center;
+    }
+
+    .portrait-frame {
+      width: 100%;
+      max-width: 340px;
+      aspect-ratio: 4 / 5;
+      margin: 0 auto 14px;
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      background-color: var(--bg-warm);
+      border: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .portrait-frame img,
+    .portrait-frame svg {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .portrait-caption strong {
+      display: block;
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.45rem;
+      color: var(--sage-deep);
+    }
+
+    .portrait-caption span {
+      display: block;
+      font-size: 0.86rem;
+      color: var(--ink-muted);
+      margin-top: 2px;
+    }
+
+    .photo-upload-row {
+      margin-top: 12px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 8px;
+    }
+
+    .photo-upload-label {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: var(--sage-deep);
+      background: var(--bg-warm);
+      border: 1px dashed var(--sage-mid);
+      padding: 6px 12px;
+      border-radius: 999px;
+      cursor: pointer;
+    }
+
+    /* Sections */
+    section {
+      padding: 68px 0;
+    }
+
+    section:nth-of-type(even) {
+      background-color: var(--bg-warm);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .section-head {
+      max-width: 720px;
+      margin-bottom: 38px;
+    }
+
+    .section-kicker {
+      font-size: 0.8rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--terracotta);
+      margin-bottom: 8px;
+    }
+
+    .section-head h2 {
+      font-size: clamp(1.95rem, 3.4vw, 2.75rem);
+      margin-bottom: 10px;
+    }
+
+    .section-head p {
+      color: var(--ink-muted);
+    }
+
+    /* Two-track overview */
+    .two-track-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 24px;
+    }
+
+    .feature-panel {
+      background-color: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 28px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .feature-panel h3 {
+      font-size: 1.65rem;
+      margin-bottom: 10px;
+    }
+
+    .feature-panel p {
+      color: var(--ink-muted);
+      margin-bottom: 16px;
+      font-size: 0.95rem;
+    }
+
+    .pill-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 20px;
+    }
+
+    .pill {
+      background-color: var(--sage-soft);
+      color: var(--sage-deep);
+      font-size: 0.82rem;
+      font-weight: 600;
+      padding: 5px 12px;
+      border-radius: 999px;
+    }
+
+    .pill.terracotta {
+      background-color: rgba(181, 93, 58, 0.12);
+      color: var(--terracotta-dark);
+    }
+
+    /* Courses */
+    .courses-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 22px;
+    }
+
+    .course-card {
+      background-color: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 24px;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .course-num {
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--terracotta);
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      margin-bottom: 6px;
+    }
+
+    .course-card h3 {
+      font-size: 1.55rem;
+      margin-bottom: 8px;
+    }
+
+    .course-card p {
+      color: var(--ink-muted);
+      font-size: 0.93rem;
+    }
+
+    /* Kadha Section */
+    .kadha-grid {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 28px;
+      align-items: start;
+    }
+
+    .ingredients-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 16px;
+      margin-bottom: 22px;
+    }
+
+    .ingredient-card {
+      background-color: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 18px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .ingredient-card strong {
+      display: block;
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.35rem;
+      color: var(--sage-deep);
+      margin-bottom: 4px;
+    }
+
+    .ingredient-card span {
+      font-size: 0.88rem;
+      color: var(--ink-muted);
+      display: block;
+    }
+
+    .kadha-box {
+      background-color: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 26px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .kadha-box h3 {
+      font-size: 1.6rem;
+      margin-bottom: 12px;
+    }
+
+    .steps-list {
+      padding-left: 18px;
+      color: var(--ink-muted);
+      font-size: 0.92rem;
+      margin-bottom: 18px;
+    }
+
+    .steps-list li {
+      margin-bottom: 7px;
+    }
+
+    .notice-box {
+      background-color: #FDF6EE;
+      border-left: 4px solid var(--terracotta);
+      padding: 14px 16px;
+      border-radius: 8px;
+      font-size: 0.86rem;
+      color: var(--ink);
+      margin-bottom: 18px;
+    }
+
+    /* Logo & Sanskrit Showcase */
+    .logo-showcase {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 24px;
+    }
+
+    .emblem-card {
+      background-color: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 24px;
+      text-align: center;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .emblem-card svg {
+      width: 100%;
+      max-width: 240px;
+      height: auto;
+      margin: 0 auto 12px;
+      display: block;
+    }
+
+    .emblem-card p {
+      font-size: 0.88rem;
+      color: var(--ink-muted);
+    }
+
+    /* Contact */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 0.95fr 1.05fr;
+      gap: 28px;
+      align-items: start;
+    }
+
+    .contact-card,
+    .form-card {
+      background-color: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 26px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .contact-item {
+      padding: 12px 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .contact-item:last-child {
+      border-bottom: none;
+    }
+
+    .contact-item strong {
+      display: block;
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--terracotta);
+      margin-bottom: 3px;
+    }
+
+    .contact-item a,
+    .contact-item span {
+      color: var(--sage-deep);
+      font-weight: 600;
+      text-decoration: none;
+      word-break: break-word;
+    }
+
+    .form-group {
+      margin-bottom: 14px;
+    }
+
+    .form-group label {
+      display: block;
+      font-size: 0.86rem;
+      font-weight: 600;
+      margin-bottom: 5px;
+      color: var(--sage-deep);
+    }
+
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+      width: 100%;
+      padding: 11px 13px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background-color: var(--bg-cream);
+      font-family: inherit;
+      font-size: 0.93rem;
+      color: var(--ink);
+    }
+
+    .form-group input:focus,
+    .form-group select:focus,
+    .form-group textarea:focus {
+      outline: none;
+      border-color: var(--sage-mid);
+      background-color: #FFFFFF;
+    }
+
+    .form-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 8px;
+    }
+
+    .form-status {
+      margin-top: 12px;
+      font-size: 0.88rem;
+      color: var(--sage-deep);
+      font-weight: 500;
+      min-height: 20px;
+    }
+
+    /* Footer */
+    footer {
+      background-color: var(--sage-deep);
+      color: #EAE4D7;
+      padding: 36px 0;
+      font-size: 0.88rem;
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    footer a {
+      color: #F4D89C;
+      text-decoration: none;
+    }
+
+    /* Modal */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(20, 30, 25, 0.58);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 18px;
+      z-index: 100;
+    }
+
+    .modal-backdrop.open {
+      display: flex;
+    }
+
+    .modal-panel {
+      background: var(--bg-card);
+      border-radius: var(--radius-md);
+      max-width: 480px;
+      width: 100%;
+      padding: 26px;
+      box-shadow: var(--shadow-md);
+      position: relative;
+      max-height: 90vh;
+      overflow-y: auto;
+    }
+
+    .modal-close {
+      position: absolute;
+      top: 14px;
+      right: 16px;
+      background: var(--bg-warm);
+      border: 1px solid var(--border);
+      color: var(--sage-deep);
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      font-size: 1.1rem;
+      cursor: pointer;
+    }
+
+    .modal-panel h3 {
+      font-size: 1.65rem;
+      margin-bottom: 6px;
+      padding-right: 32px;
+    }
+
+    .modal-panel p.modal-sub {
+      font-size: 0.88rem;
+      color: var(--ink-muted);
+      margin-bottom: 16px;
+    }
+
+    @media (max-width: 900px) {
+      .hero-grid,
+      .two-track-grid,
+      .courses-grid,
+      .kadha-grid,
+      .logo-showcase,
+      .contact-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .nav-links {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        background: var(--bg-cream);
+        border-bottom: 1px solid var(--border);
+        flex-direction: column;
+        padding: 18px 20px;
+        gap: 14px;
+      }
+
+      .nav-links.open {
+        display: flex;
+      }
+
+      .menu-toggle {
+        display: inline-flex;
+      }
+
+      .nav-actions .btn-outline {
+        display: none;
+      }
+    }
+
+    @media (max-width: 540px) {
+      .ingredients-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav-inner">
+      <a href="#top" class="brand-lockup" aria-label="Ajay Pandey Wellness Home">
+        <!-- Inline SVG Brand Emblem -->
+        <svg width="46" height="46" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Ajay Pandey Wellness Emblem">
+          <circle cx="32" cy="32" r="29" fill="#F4EFE6" stroke="#223A2E" stroke-width="2" />
+          <circle cx="32" cy="32" r="25" stroke="#B89246" stroke-width="1.2" stroke-dasharray="3 2" />
+          <path d="M32 14C36.5 21 38 27 32 34C26 27 27.5 21 32 14Z" fill="#3A5A49" />
+          <path d="M18 28C25 27.5 29.5 30 32 36C25 36.5 20.5 34 18 28Z" fill="#B55D3A" />
+          <path d="M46 28C39 27.5 34.5 30 32 36C39 36.5 43.5 34 46 28Z" fill="#B55D3A" />
+          <path d="M22 44C26 39.5 29.5 38 32 38C34.5 38 38 39.5 42 44C37.5 46.5 26.5 46.5 22 44Z" fill="#223A2E" />
+          <circle cx="32" cy="36" r="2.6" fill="#E6C27A" />
+        </svg>
+        <div class="brand-text">
+          <strong>Ajay Pandey Wellness</strong>
+          <span class="sanskrit">आरोग्यं परमं भाग्यम्</span>
+        </div>
+      </a>
+
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#batches">Live Zoom Batches</a></li>
+          <li><a href="#courses">Courses</a></li>
+          <li><a href="#kadha">Lifestyle Kadha</a></li>
+          <li><a href="#emblem">Logo &amp; Sanskrit</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="btn btn-outline btn-sm" onclick="openInquiryModal('Batch Enrollment Inquiry', 'General Live Zoom Batch')">Join Zoom Batch</button>
+        <button type="button" class="btn btn-terracotta btn-sm" onclick="openInquiryModal('Kadha Inquiry', 'Daily Kadha Pack (India)')">Kadha Inquiry</button>
+        <button type="button" class="menu-toggle" id="menuToggle" aria-label="Toggle Menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="eyebrow">ASPEUS Prayagraj Lecturer • Acupressure, Acupuncture &amp; Ayurveda</div>
+          <h1>Holistic Learning &amp; Daily Ayurvedic Wellness with Ajay Pandey</h1>
+          <div class="hero-tagline sanskrit">आरोग्यं परमं भाग्यम् • स्वस्थं जीवनं सुखी संसारः</div>
+          <p class="lead">
+            Structured around two clear pillars: <strong>Live Zoom Batches &amp; Specialized Courses</strong> in Acupressure, Acupuncture, AcuJyotish, and Diagnostic Point Systems, alongside our home-crafted <strong>Daily Lifestyle Kadha</strong> supplement made with Vijaysar, Moringa leaves, Ashwagandha, and Musli.
+          </p>
+          <div class="hero-cta-row">
+            <button type="button" class="btn btn-primary" onclick="openInquiryModal('Batch Enrollment Inquiry', 'Live Zoom Batch')">Enroll / Inquire for Zoom Batch</button>
+            <a href="#kadha" class="btn btn-terracotta">Explore Lifestyle Kadha</a>
+            <a href="#courses" class="btn btn-outline">View 4 Courses</a>
+          </div>
+          <div class="hero-highlights">
+            <span>✓ Live Zoom Teaching</span>
+            <span>✓ Domestic &amp; Overseas Learners</span>
+            <span>✓ Direct Inquiry (No Payment Gateway)</span>
+          </div>
+        </div>
+
+        <div class="portrait-card">
+          <div class="portrait-frame" id="portraitFrame">
+            <img id="mentorPhotoPreview" alt="Ajay Pandey Portrait" style="display:none;" />
+            <!-- Self-contained SVG Portrait for Ajay Pandey -->
+            <svg id="mentorDefaultSvg" viewBox="0 0 360 450" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Ajay Pandey Illustrated Portrait">
+              <rect width="360" height="450" fill="#F4EFE6" />
+              <circle cx="180" cy="176" r="118" fill="#E6EFEA" />
+              <circle cx="180" cy="176" r="106" stroke="#B89246" stroke-width="1.5" stroke-dasharray="4 4" />
+              <!-- Shoulders & Kurta -->
+              <path d="M62 430C68 346 116 310 180 310C244 310 292 346 298 430" fill="#FFFFFF" stroke="#223A2E" stroke-width="2.5" />
+              <!-- Terracotta Shawl Accent -->
+              <path d="M122 316L146 430H108C96 382 104 342 122 316Z" fill="#B55D3A" opacity="0.9" />
+              <path d="M154 310L180 352L206 310" stroke="#223A2E" stroke-width="2.5" fill="none" />
+              <!-- Neck -->
+              <path d="M156 266V312C156 325 204 325 204 312V266" fill="#DFB08C" stroke="#223A2E" stroke-width="2" />
+              <!-- Ears -->
+              <ellipse cx="114" cy="186" rx="11" ry="20" fill="#D8A782" stroke="#223A2E" stroke-width="2" />
+              <ellipse cx="246" cy="186" rx="11" ry="20" fill="#D8A782" stroke="#223A2E" stroke-width="2" />
+              <!-- Head -->
+              <path d="M118 164C118 114 146 88 180 88C214 88 242 114 242 164C242 224 214 274 180 274C146 274 118 224 118 164Z" fill="#E3B592" stroke="#223A2E" stroke-width="2.4" />
+              <!-- Grey-streaked Hair -->
+              <path d="M118 160C118 110 148 82 182 82C216 82 242 108 242 158C234 134 214 118 182 118C148 118 128 134 118 160Z" fill="#6E7376" stroke="#223A2E" stroke-width="2" />
+              <!-- Tilak -->
+              <circle cx="180" cy="138" r="4.5" fill="#B55D3A" />
+              <!-- Eyebrows -->
+              <path d="M138 164C148 157 162 158 170 163" stroke="#4D5256" stroke-width="3.2" stroke-linecap="round" />
+              <path d="M190 163C198 158 212 157 222 164" stroke="#4D5256" stroke-width="3.2" stroke-linecap="round" />
+              <!-- Eyes -->
+              <ellipse cx="154" cy="175" rx="9" ry="5.5" fill="#FFFFFF" stroke="#223A2E" stroke-width="1.8" />
+              <circle cx="154" cy="175" r="3.5" fill="#223A2E" />
+              <ellipse cx="206" cy="175" rx="9" ry="5.5" fill="#FFFFFF" stroke="#223A2E" stroke-width="1.8" />
+              <circle cx="206" cy="175" r="3.5" fill="#223A2E" />
+              <!-- Glasses -->
+              <rect x="135" y="165" width="38" height="20" rx="5" stroke="#223A2E" stroke-width="2" fill="none" />
+              <rect x="187" y="165" width="38" height="20" rx="5" stroke="#223A2E" stroke-width="2" fill="none" />
+              <line x1="173" y1="174" x2="187" y2="174" stroke="#223A2E" stroke-width="2" />
+              <!-- Nose -->
+              <path d="M180 175L176 202C175 206 181 208 186 206" stroke="#223A2E" stroke-width="2" stroke-linecap="round" fill="none" />
+              <!-- Mustache -->
+              <path d="M156 224C165 217 175 218 180 221C185 218 195 217 204 224C195 227 186 226 180 224C174 226 165 227 156 224Z" fill="#7D8285" />
+              <!-- Gentle Smile -->
+              <path d="M164 238C173 245 187 245 196 238" stroke="#223A2E" stroke-width="2.2" stroke-linecap="round" fill="none" />
+            </svg>
+          </div>
+          <div class="portrait-caption">
+            <strong>Ajay Pandey</strong>
+            <span>Lecturer in Acupressure &amp; Acupuncture • ASPEUS Prayagraj</span>
+          </div>
+          <div class="photo-upload-row">
+            <label class="photo-upload-label" for="localPortraitInput">
+              📷 Preview Local Photo File
+            </label>
+            <input type="file" id="localPortraitInput" accept="image/*" style="display:none;" onchange="previewLocalPortrait(event)" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Two Core Pillars -->
+    <section id="batches">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-kicker">Two Core Pillars</div>
+          <h2>Live Zoom Batches &amp; Daily Lifestyle Kadha</h2>
+          <p>
+            Designed for simplicity: join structured live Zoom learning cohorts with Ajay Pandey or inquire about the Daily Lifestyle Kadha supplement without complex checkout or payment gateways on the website.
+          </p>
+        </div>
+
+        <div class="two-track-grid">
+          <div class="feature-panel">
+            <h3>1. Live Zoom Online Batches</h3>
+            <p>
+              Interactive online sessions led by Ajay Pandey (ASPEUS Prayagraj) for learners across India as well as overseas students in Sweden, Dubai, and the USA. Includes live instruction, practical point/diagnostic demonstrations, and direct guidance.
+            </p>
+            <div class="pill-list">
+              <span class="pill">Live Zoom Sessions</span>
+              <span class="pill">India &amp; International</span>
+              <span class="pill">Guided Practice</span>
+              <span class="pill">Direct Batch Inquiry</span>
+            </div>
+            <button type="button" class="btn btn-primary" onclick="openInquiryModal('Batch Enrollment Inquiry', 'Live Zoom Online Batch')">Inquire for Live Zoom Batch</button>
+          </div>
+
+          <div class="feature-panel">
+            <h3>2. Daily Lifestyle Kadha Supplement</h3>
+            <p>
+              A home-crafted wellness supplement formulated around four core botanicals—Vijaysar, Moringa leaves, Ashwagandha, and Musli—positioned strictly as a daily lifestyle supplement rather than a medical cure.
+            </p>
+            <div class="pill-list">
+              <span class="pill terracotta">Lifestyle Supplement</span>
+              <span class="pill terracotta">4 Core Herbs</span>
+              <span class="pill terracotta">Domestic Order Inquiry</span>
+            </div>
+            <button type="button" class="btn btn-terracotta" onclick="openInquiryModal('Kadha Inquiry', 'Daily Lifestyle Kadha (Standard Pack)')">Request Kadha Details / Order</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4 Courses -->
+    <section id="courses">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-kicker">Structured Learning</div>
+          <h2>Specialized Courses in Live Zoom Batches</h2>
+          <p>
+            Select any of the four courses below to open a pre-filled inquiry modal and connect directly via WhatsApp or email.
+          </p>
+        </div>
+
+        <div class="courses-grid">
+          <article class="course-card">
+            <div>
+              <div class="course-num">Course 01</div>
+              <h3>AcuJyotish</h3>
+              <p>
+                Explore the intersection of holistic energy patterns, constitutional tendencies, and acupressure principles taught live on Zoom by Ajay Pandey.
+              </p>
+            </div>
+            <div>
+              <button type="button" class="btn btn-outline btn-sm" onclick="openInquiryModal('Course Enrollment Inquiry', 'AcuJyotish')">Inquire About AcuJyotish</button>
+            </div>
+          </article>
+
+          <article class="course-card">
+            <div>
+              <div class="course-num">Course 02</div>
+              <h3>Pulse Diagnosis</h3>
+              <p>
+                Focused training on observing subtle pulse qualities, balance patterns, and structured assessment habits in guided live sessions.
+              </p>
+            </div>
+            <div>
+              <button type="button" class="btn btn-outline btn-sm" onclick="openInquiryModal('Course Enrollment Inquiry', 'Pulse Diagnosis')">Inquire About Pulse Diagnosis</button>
+            </div>
+          </article>
+
+          <article class="course-card">
+            <div>
+              <div class="course-num">Course 03</div>
+              <h3>Abdominal diagnosis and 3 point treatment</h3>
+              <p>
+                Learn abdominal palpation and assessment mapped to focused three-point treatment protocols with live step-by-step demonstration.
+              </p>
+            </div>
+            <div>
+              <button type="button" class="btn btn-outline btn-sm" onclick="openInquiryModal('Course Enrollment Inquiry', 'Abdominal diagnosis and 3 point treatment')">Inquire About Abdominal &amp; 3-Point</button>
+            </div>
+          </article>
+
+          <article class="course-card">
+            <div>
+              <div class="course-num">Course 04</div>
+              <h3>1 point diagnosis and 3 point treatment</h3>
+              <p>
+                Practical methodology pairing targeted single-point diagnostic observation with concise three-point treatment selection.
+              </p>
+            </div>
+            <div>
+              <button type="button" class="btn btn-outline btn-sm" onclick="openInquiryModal('Course Enrollment Inquiry', '1 point diagnosis and 3 point treatment')">Inquire About 1-Point &amp; 3-Point</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Lifestyle Kadha -->
+    <section id="kadha">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-kicker">Daily Wellness Formulation</div>
+          <h2>Lifestyle Kadha Constituents &amp; Usage</h2>
+          <p>
+            Prepared as a daily lifestyle supplement rooted in traditional Ayurvedic botanicals, with transparent ingredients and clear wellness boundaries.
+          </p>
+        </div>
+
+        <div class="kadha-grid">
+          <div>
+            <div class="ingredients-grid">
+              <div class="ingredient-card">
+                <strong>Vijaysar</strong>
+                <span>Traditional botanical constituent valued in daily herbal wellness routines.</span>
+              </div>
+              <div class="ingredient-card">
+                <strong>Moringa leaves</strong>
+                <span>Nutrient-dense leaf botanical supporting everyday vitality and balance.</span>
+              </div>
+              <div class="ingredient-card">
+                <strong>Ashwagandha</strong>
+                <span>Classic adaptogenic root used in daily lifestyle and stress-balance habits.</span>
+              </div>
+              <div class="ingredient-card">
+                <strong>Musli</strong>
+                <span>Traditional restorative botanical included in the four-herb blend.</span>
+              </div>
+            </div>
+
+            <div class="notice-box">
+              <strong>Wellness &amp; Consultation Notice:</strong> This kadha is positioned strictly as a <strong>daily lifestyle supplement</strong> and is not intended to diagnose, treat, cure, or prevent any disease (including blood pressure or diabetes). Please consult a qualified physician before use, especially if you take prescription medication, are pregnant or nursing, or have an existing health condition.
+            </div>
+          </div>
+
+          <div class="kadha-box">
+            <h3>Simple Daily Preparation &amp; Order Inquiry</h3>
+            <ol class="steps-list">
+              <li>Measure the recommended portion of the Vijaysar, Moringa leaves, Ashwagandha, and Musli blend.</li>
+              <li>Simmer gently in water for a warm herbal decoction, strain into a cup, and enjoy as part of your daily routine.</li>
+              <li>Store in a cool, dry, airtight container away from direct sunlight.</li>
+            </ol>
+
+            <div class="form-group">
+              <label for="kadhaPackSelect">Select Pack Option for Inquiry</label>
+              <select id="kadhaPackSelect">
+                <option value="Daily Kadha — 1 Month Pack (India Inquiry)">Daily Kadha — 1 Month Pack (India Inquiry)</option>
+                <option value="Daily Kadha — 2 Month Pack (India Inquiry)">Daily Kadha — 2 Month Pack (India Inquiry)</option>
+                <option value="Daily Kadha — Family / Value Pack (India Inquiry)">Daily Kadha — Family / Value Pack (India Inquiry)</option>
+              </select>
+            </div>
+
+            <button type="button" class="btn btn-terracotta" style="width: 100%;" onclick="openSelectedKadhaModal()">Inquire / Request Kadha Order</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Logo & Sanskrit Taglines -->
+    <section id="emblem">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-kicker">Brand Identity</div>
+          <h2>Website Logo &amp; Sanskrit Taglines</h2>
+          <p>
+            Crisp inline vector emblems featuring the Sanskrit taglines <strong>आरोग्यं परमं भाग्यम्</strong> and <strong>स्वस्थं जीवनं सुखी संसारः</strong>.
+          </p>
+        </div>
+
+        <div class="logo-showcase">
+          <div class="emblem-card">
+            <svg viewBox="0 0 260 220" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Aarogyam Paramam Bhagyam Emblem">
+              <rect x="6" y="6" width="248" height="208" rx="18" fill="#FBF8F3" stroke="#E2DACB" stroke-width="1.5" />
+              <circle cx="130" cy="86" r="56" stroke="#223A2E" stroke-width="2" />
+              <circle cx="130" cy="86" r="50" stroke="#B55D3A" stroke-width="1.2" />
+              <path d="M130 42C140 58 142 74 130 88C118 74 120 58 130 42Z" fill="#3A5A49" />
+              <path d="M96 76C112 75 122 80 130 92C114 94 102 88 96 76Z" fill="#B55D3A" />
+              <path d="M164 76C148 75 138 80 130 92C146 94 158 88 164 76Z" fill="#B55D3A" />
+              <path d="M104 108C114 98 123 95 130 95C137 95 146 98 156 108C144 114 116 114 104 108Z" fill="#223A2E" />
+              <text x="130" y="168" text-anchor="middle" fill="#223A2E" font-family="Cormorant Garamond, serif" font-size="20" font-weight="700">AJAY PANDEY WELLNESS</text>
+              <text x="130" y="194" text-anchor="middle" fill="#B55D3A" font-family="Noto Sans Devanagari, sans-serif" font-size="16" font-weight="600">आरोग्यं परमं भाग्यम्</text>
+            </svg>
+            <p>Primary medallion emblem with <strong>आरोग्यं परमं भाग्यम्</strong>.</p>
+          </div>
+
+          <div class="emblem-card">
+            <svg viewBox="0 0 260 220" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Swastham Jeevanam Sukhi Sansarah Emblem">
+              <rect x="6" y="6" width="248" height="208" rx="18" fill="#FBF8F3" stroke="#E2DACB" stroke-width="1.5" />
+              <circle cx="130" cy="86" r="56" stroke="#B89246" stroke-width="2" />
+              <circle cx="130" cy="86" r="49" stroke="#3A5A49" stroke-width="1.2" stroke-dasharray="4 3" />
+              <path d="M130 44C139 58 141 72 130 86C119 72 121 58 130 44Z" fill="#223A2E" />
+              <path d="M100 84C112 78 122 82 130 92C118 96 106 92 100 84Z" fill="#3A5A49" />
+              <path d="M160 84C148 78 138 82 130 92C142 96 154 92 160 84Z" fill="#3A5A49" />
+              <circle cx="130" cy="92" r="4" fill="#B55D3A" />
+              <text x="130" y="168" text-anchor="middle" fill="#223A2E" font-family="Cormorant Garamond, serif" font-size="20" font-weight="700">AJAY PANDEY WELLNESS</text>
+              <text x="130" y="194" text-anchor="middle" fill="#3A5A49" font-family="Noto Sans Devanagari, sans-serif" font-size="15" font-weight="600">स्वस्थं जीवनं सुखी संसारः</text>
+            </svg>
+            <p>Companion emblem featuring <strong>स्वस्थं जीवनं सुखी संसारः</strong>.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-kicker">Direct Channels</div>
+          <h2>Connect with Ajay Pandey Wellness</h2>
+          <p>
+            No payment gateway is built into this website. Reach out directly via WhatsApp, phone, or email for batch schedules, course details, or lifestyle Kadha inquiries.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-card">
+            <div class="contact-item">
+              <strong>Mobile &amp; WhatsApp</strong>
+              <a href="https://wa.me/919506474980" target="_blank" rel="noopener noreferrer">+91 95064 74980 (WhatsApp: 919506474980)</a>
+            </div>
+            <div class="contact-item">
+              <strong>Email</strong>
+              <a href="mailto:ajaypandeywellness@gmail.com">ajaypandeywellness@gmail.com</a>
+            </div>
+            <div class="contact-item">
+              <strong>Website Domain</strong>
+              <span>http://ajaypandeywellness.com/</span>
+            </div>
+            <div class="contact-item">
+              <strong>Teaching Base</strong>
+              <span>ASPEUS Prayagraj • Live Zoom Batches &amp; Lifestyle Kadha</span>
+            </div>
+          </div>
+
+          <div class="form-card">
+            <h3 style="font-size: 1.55rem; margin-bottom: 12px;">Send an Inquiry</h3>
+            <form id="directInquiryForm" onsubmit="handleDirectForm(event)">
+              <div class="form-group">
+                <label for="senderName">Your Name</label>
+                <input type="text" id="senderName" required placeholder="Enter your full name" />
+              </div>
+              <div class="form-group">
+                <label for="inquiryTopic">Topic</label>
+                <select id="inquiryTopic">
+                  <option value="Live Zoom Batch Inquiry">Live Zoom Batch Inquiry</option>
+                  <option value="Course: AcuJyotish">Course: AcuJyotish</option>
+                  <option value="Course: Pulse Diagnosis">Course: Pulse Diagnosis</option>
+                  <option value="Course: Abdominal diagnosis and 3 point treatment">Course: Abdominal diagnosis and 3 point treatment</option>
+                  <option value="Course: 1 point diagnosis and 3 point treatment">Course: 1 point diagnosis and 3 point treatment</option>
+                  <option value="Daily Lifestyle Kadha Inquiry">Daily Lifestyle Kadha Inquiry</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="senderMessage">Message</label>
+                <textarea id="senderMessage" rows="3" required placeholder="Share your question, city/country, or preferred batch/pack..."></textarea>
+              </div>
+              <div class="form-actions">
+                <button type="submit" class="btn btn-primary">Send via WhatsApp</button>
+                <button type="button" class="btn btn-outline" onclick="sendFormViaEmail()">Open Email Client</button>
+              </div>
+              <div class="form-status" id="directFormStatus"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div>
+        <strong>Ajay Pandey Wellness</strong> — <span class="sanskrit">आरोग्यं परमं भाग्यम्</span><br />
+        Mob: <a href="tel:+919506474980">9506474980</a> • Email: <a href="mailto:ajaypandeywellness@gmail.com">ajaypandeywellness@gmail.com</a>
+      </div>
+      <div>
+        Lifestyle Kadha is a daily wellness supplement, not a medical cure. • No on-site payment gateway.
+      </div>
+    </div>
+  </footer>
+
+  <!-- Inquiry Modal -->
+  <div class="modal-backdrop" id="inquiryModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-panel">
+      <button type="button" class="modal-close" onclick="closeInquiryModal()" aria-label="Close modal">×</button>
+      <h3 id="modalTitle">Inquiry</h3>
+      <p class="modal-sub">No online payment is processed on the website. Submit your details to message on WhatsApp or email directly.</p>
+      <form id="modalInquiryForm" onsubmit="handleModalSubmit(event)">
+        <div class="form-group">
+          <label for="modalSelectedItem">Selected Option</label>
+          <input type="text" id="modalSelectedItem" readonly />
+        </div>
+        <div class="form-group">
+          <label for="modalUserName">Your Name</label>
+          <input type="text" id="modalUserName" required placeholder="Your name" />
+        </div>
+        <div class="form-group">
+          <label for="modalUserPhone">Phone / WhatsApp</label>
+          <input type="text" id="modalUserPhone" required placeholder="Your phone or WhatsApp number" />
+        </div>
+        <div class="form-group">
+          <label for="modalUserNotes">Notes / Location</label>
+          <textarea id="modalUserNotes" rows="3" placeholder="Any questions about timings, syllabus, or domestic delivery..."></textarea>
+        </div>
+        <div class="form-actions">
+          <button type="submit" class="btn btn-primary" style="flex: 1;">Send on WhatsApp</button>
+          <button type="button" class="btn btn-outline" onclick="sendModalViaEmail()">Email</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script>
+    const WHATSAPP_NUMBER = '919506474980';
+    const CONTACT_EMAIL = 'ajaypandeywellness@gmail.com';
+
+    const menuToggle = document.getElementById('menuToggle');
+    const navLinks = document.getElementById('navLinks');
+    if (menuToggle && navLinks) {
+      menuToggle.addEventListener('click', () => {
+        navLinks.classList.toggle('open');
+      });
+      navLinks.querySelectorAll('a').forEach(link => {
+        link.addEventListener('click', () => navLinks.classList.remove('open'));
+      });
+    }
+
+    function previewLocalPortrait(event) {
+      const file = event.target.files && event.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = function(e) {
+        const img = document.getElementById('mentorPhotoPreview');
+        const svg = document.getElementById('mentorDefaultSvg');
+        if (img && svg) {
+          img.src = e.target.result;
+          img.style.display = 'block';
+          svg.style.display = 'none';
+        }
+      };
+      reader.readAsDataURL(file);
+    }
+
+    const modal = document.getElementById('inquiryModal');
+    function openInquiryModal(title, selectedOption) {
+      document.getElementById('modalTitle').textContent = title;
+      document.getElementById('modalSelectedItem').value = selectedOption;
+      modal.classList.add('open');
+    }
+
+    function openSelectedKadhaModal() {
+      const pack = document.getElementById('kadhaPackSelect').value;
+      openInquiryModal('Kadha Inquiry', pack);
+    }
+
+    function closeInquiryModal() {
+      modal.classList.remove('open');
+    }
+
+    modal.addEventListener('click', function(e) {
+      if (e.target === modal) closeInquiryModal();
+    });
+
+    function buildWhatsAppUrl(text) {
+      return `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(text)}`;
+    }
+
+    function handleModalSubmit(event) {
+      event.preventDefault();
+      const option = document.getElementById('modalSelectedItem').value;
+      const name = document.getElementById('modalUserName').value.trim();
+      const phone = document.getElementById('modalUserPhone').value.trim();
+      const notes = document.getElementById('modalUserNotes').value.trim();
+      const message = `Namaste Ajay Pandey Wellness,
+Option: ${option}
+Name: ${name}
+Contact: ${phone}
+Notes: ${notes || 'N/A'}`;
+      window.open(buildWhatsAppUrl(message), '_blank', 'noopener,noreferrer');
+      closeInquiryModal();
+    }
+
+    function sendModalViaEmail() {
+      const option = document.getElementById('modalSelectedItem').value;
+      const name = document.getElementById('modalUserName').value.trim();
+      const phone = document.getElementById('modalUserPhone').value.trim();
+      const notes = document.getElementById('modalUserNotes').value.trim();
+      const subject = encodeURIComponent(`Inquiry: ${option}`);
+      const body = encodeURIComponent(`Name: ${name}
+Contact: ${phone}
+Option: ${option}
+Notes: ${notes}`);
+      window.location.href = `mailto:${CONTACT_EMAIL}?subject=${subject}&body=${body}`;
+    }
+
+    function handleDirectForm(event) {
+      event.preventDefault();
+      const name = document.getElementById('senderName').value.trim();
+      const topic = document.getElementById('inquiryTopic').value;
+      const msg = document.getElementById('senderMessage').value.trim();
+      const statusEl = document.getElementById('directFormStatus');
+      const fullMsg = `Namaste Ajay Pandey Wellness,
+Name: ${name}
+Topic: ${topic}
+Message: ${msg}`;
+      window.open(buildWhatsAppUrl(fullMsg), '_blank', 'noopener,noreferrer');
+      statusEl.textContent = 'Opening WhatsApp with your pre-filled inquiry message...';
+    }
+
+    function sendFormViaEmail() {
+      const name = document.getElementById('senderName').value.trim();
+      const topic = document.getElementById('inquiryTopic').value;
+      const msg = document.getElementById('senderMessage').value.trim();
+      const statusEl = document.getElementById('directFormStatus');
+      const subject = encodeURIComponent(`${topic} — from ${name || 'Visitor'}`);
+      const body = encodeURIComponent(`Name: ${name}
+Topic: ${topic}
+
+${msg}`);
+      window.location.href = `mailto:${CONTACT_EMAIL}?subject=${subject}&body=${body}`;
+      statusEl.textContent = `Opening your email client addressed to ${CONTACT_EMAIL}...`;
+    }
+  </script>
+</body>
+</html>
