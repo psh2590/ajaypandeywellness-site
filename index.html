@@ -3,11 +3,11 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Ajay Pandey Wellness — Acupressure, Acupuncture &amp; Ayurvedic Lifestyle Supplement</title>
+  <title>Ajay Pandey Wellness — Acupressure, Acupuncture &amp; Daily Lifestyle Kadha</title>
   <meta name="description" content="Live Zoom acupressure and acupuncture batches with Ajay Pandey (ASPEUS Prayagraj) alongside the Daily Lifestyle Kadha supplement crafted from Vijaysar, Moringa leaves, Ashwagandha, and Musli." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <style>
     :root {
       --bg-cream: #FBF8F3;
@@ -18,7 +18,6 @@
       --sage-soft: #E8EFEA;
       --terracotta: #B55D3A;
       --terracotta-dark: #934729;
-      --gold: #B89246;
       --ink: #1E2421;
       --ink-muted: #525E58;
       --border: #E2DACB;
@@ -45,10 +44,6 @@
       color: var(--ink);
       line-height: 1.65;
       -webkit-font-smoothing: antialiased;
-    }
-
-    .sanskrit {
-      font-family: 'Noto Sans Devanagari', sans-serif;
     }
 
     h1, h2, h3, .font-display {
@@ -145,6 +140,16 @@
       color: var(--sage-deep);
     }
 
+    .brand-avatar {
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      object-fit: cover;
+      object-position: top center;
+      border: 2px solid var(--sage-deep);
+      flex-shrink: 0;
+    }
+
     .brand-text strong {
       display: block;
       font-family: 'Cormorant Garamond', serif;
@@ -225,14 +230,7 @@
 
     .hero h1 {
       font-size: clamp(2.3rem, 4.4vw, 3.55rem);
-      margin-bottom: 14px;
-    }
-
-    .hero-tagline {
-      font-size: 1.08rem;
-      color: var(--terracotta-dark);
-      font-weight: 600;
-      margin-bottom: 14px;
+      margin-bottom: 16px;
     }
 
     .hero p.lead {
@@ -276,23 +274,20 @@
       overflow: hidden;
       background-color: var(--bg-warm);
       border: 1px solid var(--border);
-      display: flex;
-      align-items: center;
-      justify-content: center;
     }
 
-    .portrait-frame img,
-    .portrait-frame svg {
+    .portrait-frame img {
       width: 100%;
       height: 100%;
       object-fit: cover;
+      object-position: top center;
       display: block;
     }
 
     .portrait-caption strong {
       display: block;
       font-family: 'Cormorant Garamond', serif;
-      font-size: 1.45rem;
+      font-size: 1.5rem;
       color: var(--sage-deep);
     }
 
@@ -301,28 +296,6 @@
       font-size: 0.86rem;
       color: var(--ink-muted);
       margin-top: 2px;
-    }
-
-    .photo-upload-row {
-      margin-top: 12px;
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: center;
-      gap: 8px;
-    }
-
-    .photo-upload-label {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      font-size: 0.8rem;
-      font-weight: 600;
-      color: var(--sage-deep);
-      background: var(--bg-warm);
-      border: 1px dashed var(--sage-mid);
-      padding: 6px 12px;
-      border-radius: 999px;
-      cursor: pointer;
     }
 
     /* Sections */
@@ -515,35 +488,6 @@
       margin-bottom: 18px;
     }
 
-    /* Logo & Sanskrit Showcase */
-    .logo-showcase {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 24px;
-    }
-
-    .emblem-card {
-      background-color: var(--bg-card);
-      border: 1px solid var(--border);
-      border-radius: var(--radius-md);
-      padding: 24px;
-      text-align: center;
-      box-shadow: var(--shadow-sm);
-    }
-
-    .emblem-card svg {
-      width: 100%;
-      max-width: 240px;
-      height: auto;
-      margin: 0 auto 12px;
-      display: block;
-    }
-
-    .emblem-card p {
-      font-size: 0.88rem;
-      color: var(--ink-muted);
-    }
-
     /* Contact */
     .contact-grid {
       display: grid;
@@ -715,7 +659,6 @@
       .two-track-grid,
       .courses-grid,
       .kadha-grid,
-      .logo-showcase,
       .contact-grid {
         grid-template-columns: 1fr;
       }
@@ -757,19 +700,10 @@
   <header>
     <div class="container nav-inner">
       <a href="#top" class="brand-lockup" aria-label="Ajay Pandey Wellness Home">
-        <!-- Inline SVG Brand Emblem -->
-        <svg width="46" height="46" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Ajay Pandey Wellness Emblem">
-          <circle cx="32" cy="32" r="29" fill="#F4EFE6" stroke="#223A2E" stroke-width="2" />
-          <circle cx="32" cy="32" r="25" stroke="#B89246" stroke-width="1.2" stroke-dasharray="3 2" />
-          <path d="M32 14C36.5 21 38 27 32 34C26 27 27.5 21 32 14Z" fill="#3A5A49" />
-          <path d="M18 28C25 27.5 29.5 30 32 36C25 36.5 20.5 34 18 28Z" fill="#B55D3A" />
-          <path d="M46 28C39 27.5 34.5 30 32 36C39 36.5 43.5 34 46 28Z" fill="#B55D3A" />
-          <path d="M22 44C26 39.5 29.5 38 32 38C34.5 38 38 39.5 42 44C37.5 46.5 26.5 46.5 22 44Z" fill="#223A2E" />
-          <circle cx="32" cy="36" r="2.6" fill="#E6C27A" />
-        </svg>
+        <img src="ajay-pandey.jpg" alt="Ajay Pandey" class="brand-avatar" />
         <div class="brand-text">
           <strong>Ajay Pandey Wellness</strong>
-          <span class="sanskrit">आरोग्यं परमं भाग्यम्</span>
+          <span>Acupressure, Acupuncture &amp; Kadha</span>
         </div>
       </a>
 
@@ -778,7 +712,6 @@
           <li><a href="#batches">Live Zoom Batches</a></li>
           <li><a href="#courses">Courses</a></li>
           <li><a href="#kadha">Lifestyle Kadha</a></li>
-          <li><a href="#emblem">Logo &amp; Sanskrit</a></li>
           <li><a href="#contact">Contact</a></li>
         </ul>
       </nav>
@@ -797,10 +730,9 @@
       <div class="container hero-grid">
         <div>
           <div class="eyebrow">ASPEUS Prayagraj Lecturer • Acupressure, Acupuncture &amp; Ayurveda</div>
-          <h1>Holistic Learning &amp; Daily Ayurvedic Wellness with Ajay Pandey</h1>
-          <div class="hero-tagline sanskrit">आरोग्यं परमं भाग्यम् • स्वस्थं जीवनं सुखी संसारः</div>
+          <h1>Live Zoom Batches &amp; Daily Lifestyle Kadha with Ajay Pandey</h1>
           <p class="lead">
-            Structured around two clear pillars: <strong>Live Zoom Batches &amp; Specialized Courses</strong> in Acupressure, Acupuncture, AcuJyotish, and Diagnostic Point Systems, alongside our home-crafted <strong>Daily Lifestyle Kadha</strong> supplement made with Vijaysar, Moringa leaves, Ashwagandha, and Musli.
+            Focused on two core offerings: <strong>Live Zoom Batches &amp; Specialized Courses</strong> in Acupressure, Acupuncture, AcuJyotish, and Diagnostic Point Systems, alongside our home-crafted <strong>Daily Lifestyle Kadha</strong> supplement made with Vijaysar, Moringa leaves, Ashwagandha, and Musli.
           </p>
           <div class="hero-cta-row">
             <button type="button" class="btn btn-primary" onclick="openInquiryModal('Batch Enrollment Inquiry', 'Live Zoom Batch')">Enroll / Inquire for Zoom Batch</button>
@@ -815,58 +747,12 @@
         </div>
 
         <div class="portrait-card">
-          <div class="portrait-frame" id="portraitFrame">
-            <img id="mentorPhotoPreview" alt="Ajay Pandey Portrait" style="display:none;" />
-            <!-- Self-contained SVG Portrait for Ajay Pandey -->
-            <svg id="mentorDefaultSvg" viewBox="0 0 360 450" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Ajay Pandey Illustrated Portrait">
-              <rect width="360" height="450" fill="#F4EFE6" />
-              <circle cx="180" cy="176" r="118" fill="#E6EFEA" />
-              <circle cx="180" cy="176" r="106" stroke="#B89246" stroke-width="1.5" stroke-dasharray="4 4" />
-              <!-- Shoulders & Kurta -->
-              <path d="M62 430C68 346 116 310 180 310C244 310 292 346 298 430" fill="#FFFFFF" stroke="#223A2E" stroke-width="2.5" />
-              <!-- Terracotta Shawl Accent -->
-              <path d="M122 316L146 430H108C96 382 104 342 122 316Z" fill="#B55D3A" opacity="0.9" />
-              <path d="M154 310L180 352L206 310" stroke="#223A2E" stroke-width="2.5" fill="none" />
-              <!-- Neck -->
-              <path d="M156 266V312C156 325 204 325 204 312V266" fill="#DFB08C" stroke="#223A2E" stroke-width="2" />
-              <!-- Ears -->
-              <ellipse cx="114" cy="186" rx="11" ry="20" fill="#D8A782" stroke="#223A2E" stroke-width="2" />
-              <ellipse cx="246" cy="186" rx="11" ry="20" fill="#D8A782" stroke="#223A2E" stroke-width="2" />
-              <!-- Head -->
-              <path d="M118 164C118 114 146 88 180 88C214 88 242 114 242 164C242 224 214 274 180 274C146 274 118 224 118 164Z" fill="#E3B592" stroke="#223A2E" stroke-width="2.4" />
-              <!-- Grey-streaked Hair -->
-              <path d="M118 160C118 110 148 82 182 82C216 82 242 108 242 158C234 134 214 118 182 118C148 118 128 134 118 160Z" fill="#6E7376" stroke="#223A2E" stroke-width="2" />
-              <!-- Tilak -->
-              <circle cx="180" cy="138" r="4.5" fill="#B55D3A" />
-              <!-- Eyebrows -->
-              <path d="M138 164C148 157 162 158 170 163" stroke="#4D5256" stroke-width="3.2" stroke-linecap="round" />
-              <path d="M190 163C198 158 212 157 222 164" stroke="#4D5256" stroke-width="3.2" stroke-linecap="round" />
-              <!-- Eyes -->
-              <ellipse cx="154" cy="175" rx="9" ry="5.5" fill="#FFFFFF" stroke="#223A2E" stroke-width="1.8" />
-              <circle cx="154" cy="175" r="3.5" fill="#223A2E" />
-              <ellipse cx="206" cy="175" rx="9" ry="5.5" fill="#FFFFFF" stroke="#223A2E" stroke-width="1.8" />
-              <circle cx="206" cy="175" r="3.5" fill="#223A2E" />
-              <!-- Glasses -->
-              <rect x="135" y="165" width="38" height="20" rx="5" stroke="#223A2E" stroke-width="2" fill="none" />
-              <rect x="187" y="165" width="38" height="20" rx="5" stroke="#223A2E" stroke-width="2" fill="none" />
-              <line x1="173" y1="174" x2="187" y2="174" stroke="#223A2E" stroke-width="2" />
-              <!-- Nose -->
-              <path d="M180 175L176 202C175 206 181 208 186 206" stroke="#223A2E" stroke-width="2" stroke-linecap="round" fill="none" />
-              <!-- Mustache -->
-              <path d="M156 224C165 217 175 218 180 221C185 218 195 217 204 224C195 227 186 226 180 224C174 226 165 227 156 224Z" fill="#7D8285" />
-              <!-- Gentle Smile -->
-              <path d="M164 238C173 245 187 245 196 238" stroke="#223A2E" stroke-width="2.2" stroke-linecap="round" fill="none" />
-            </svg>
+          <div class="portrait-frame">
+            <img src="ajay-pandey.jpg" alt="Ajay Pandey" />
           </div>
           <div class="portrait-caption">
             <strong>Ajay Pandey</strong>
             <span>Lecturer in Acupressure &amp; Acupuncture • ASPEUS Prayagraj</span>
-          </div>
-          <div class="photo-upload-row">
-            <label class="photo-upload-label" for="localPortraitInput">
-              📷 Preview Local Photo File
-            </label>
-            <input type="file" id="localPortraitInput" accept="image/*" style="display:none;" onchange="previewLocalPortrait(event)" />
           </div>
         </div>
       </div>
@@ -876,10 +762,10 @@
     <section id="batches">
       <div class="container">
         <div class="section-head">
-          <div class="section-kicker">Two Core Pillars</div>
+          <div class="section-kicker">Two Core Features</div>
           <h2>Live Zoom Batches &amp; Daily Lifestyle Kadha</h2>
           <p>
-            Designed for simplicity: join structured live Zoom learning cohorts with Ajay Pandey or inquire about the Daily Lifestyle Kadha supplement without complex checkout or payment gateways on the website.
+            Join structured live Zoom learning cohorts with Ajay Pandey or inquire about the Daily Lifestyle Kadha supplement directly via WhatsApp or email.
           </p>
         </div>
 
@@ -931,7 +817,7 @@
               <div class="course-num">Course 01</div>
               <h3>AcuJyotish</h3>
               <p>
-                Explore the intersection of holistic energy patterns, constitutional tendencies, and acupressure principles taught live on Zoom by Ajay Pandey.
+                Explore holistic energy patterns, constitutional tendencies, and acupressure principles taught live on Zoom by Ajay Pandey.
               </p>
             </div>
             <div>
@@ -1041,51 +927,6 @@
       </div>
     </section>
 
-    <!-- Logo & Sanskrit Taglines -->
-    <section id="emblem">
-      <div class="container">
-        <div class="section-head">
-          <div class="section-kicker">Brand Identity</div>
-          <h2>Website Logo &amp; Sanskrit Taglines</h2>
-          <p>
-            Crisp inline vector emblems featuring the Sanskrit taglines <strong>आरोग्यं परमं भाग्यम्</strong> and <strong>स्वस्थं जीवनं सुखी संसारः</strong>.
-          </p>
-        </div>
-
-        <div class="logo-showcase">
-          <div class="emblem-card">
-            <svg viewBox="0 0 260 220" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Aarogyam Paramam Bhagyam Emblem">
-              <rect x="6" y="6" width="248" height="208" rx="18" fill="#FBF8F3" stroke="#E2DACB" stroke-width="1.5" />
-              <circle cx="130" cy="86" r="56" stroke="#223A2E" stroke-width="2" />
-              <circle cx="130" cy="86" r="50" stroke="#B55D3A" stroke-width="1.2" />
-              <path d="M130 42C140 58 142 74 130 88C118 74 120 58 130 42Z" fill="#3A5A49" />
-              <path d="M96 76C112 75 122 80 130 92C114 94 102 88 96 76Z" fill="#B55D3A" />
-              <path d="M164 76C148 75 138 80 130 92C146 94 158 88 164 76Z" fill="#B55D3A" />
-              <path d="M104 108C114 98 123 95 130 95C137 95 146 98 156 108C144 114 116 114 104 108Z" fill="#223A2E" />
-              <text x="130" y="168" text-anchor="middle" fill="#223A2E" font-family="Cormorant Garamond, serif" font-size="20" font-weight="700">AJAY PANDEY WELLNESS</text>
-              <text x="130" y="194" text-anchor="middle" fill="#B55D3A" font-family="Noto Sans Devanagari, sans-serif" font-size="16" font-weight="600">आरोग्यं परमं भाग्यम्</text>
-            </svg>
-            <p>Primary medallion emblem with <strong>आरोग्यं परमं भाग्यम्</strong>.</p>
-          </div>
-
-          <div class="emblem-card">
-            <svg viewBox="0 0 260 220" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Swastham Jeevanam Sukhi Sansarah Emblem">
-              <rect x="6" y="6" width="248" height="208" rx="18" fill="#FBF8F3" stroke="#E2DACB" stroke-width="1.5" />
-              <circle cx="130" cy="86" r="56" stroke="#B89246" stroke-width="2" />
-              <circle cx="130" cy="86" r="49" stroke="#3A5A49" stroke-width="1.2" stroke-dasharray="4 3" />
-              <path d="M130 44C139 58 141 72 130 86C119 72 121 58 130 44Z" fill="#223A2E" />
-              <path d="M100 84C112 78 122 82 130 92C118 96 106 92 100 84Z" fill="#3A5A49" />
-              <path d="M160 84C148 78 138 82 130 92C142 96 154 92 160 84Z" fill="#3A5A49" />
-              <circle cx="130" cy="92" r="4" fill="#B55D3A" />
-              <text x="130" y="168" text-anchor="middle" fill="#223A2E" font-family="Cormorant Garamond, serif" font-size="20" font-weight="700">AJAY PANDEY WELLNESS</text>
-              <text x="130" y="194" text-anchor="middle" fill="#3A5A49" font-family="Noto Sans Devanagari, sans-serif" font-size="15" font-weight="600">स्वस्थं जीवनं सुखी संसारः</text>
-            </svg>
-            <p>Companion emblem featuring <strong>स्वस्थं जीवनं सुखी संसारः</strong>.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
     <!-- Contact -->
     <section id="contact">
       <div class="container">
@@ -1109,7 +950,7 @@
             </div>
             <div class="contact-item">
               <strong>Website Domain</strong>
-              <span>http://ajaypandeywellness.com/</span>
+              <span>https://ajaypandeywellness.com/</span>
             </div>
             <div class="contact-item">
               <strong>Teaching Base</strong>
@@ -1154,7 +995,7 @@
   <footer>
     <div class="container footer-inner">
       <div>
-        <strong>Ajay Pandey Wellness</strong> — <span class="sanskrit">आरोग्यं परमं भाग्यम्</span><br />
+        <strong>Ajay Pandey Wellness</strong><br />
         Mob: <a href="tel:+919506474980">9506474980</a> • Email: <a href="mailto:ajaypandeywellness@gmail.com">ajaypandeywellness@gmail.com</a>
       </div>
       <div>
@@ -1207,22 +1048,6 @@
       navLinks.querySelectorAll('a').forEach(link => {
         link.addEventListener('click', () => navLinks.classList.remove('open'));
       });
-    }
-
-    function previewLocalPortrait(event) {
-      const file = event.target.files && event.target.files[0];
-      if (!file) return;
-      const reader = new FileReader();
-      reader.onload = function(e) {
-        const img = document.getElementById('mentorPhotoPreview');
-        const svg = document.getElementById('mentorDefaultSvg');
-        if (img && svg) {
-          img.src = e.target.result;
-          img.style.display = 'block';
-          svg.style.display = 'none';
-        }
-      };
-      reader.readAsDataURL(file);
     }
 
     const modal = document.getElementById('inquiryModal');
